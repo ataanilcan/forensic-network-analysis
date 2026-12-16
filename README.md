@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Forensic Network Analysis & Criminal Intelligence System
 
 A multi-layer graph analytics desktop application built with **Python, NetworkX, SciPy, PyVis, Streamlit, and PyWebView** to uncover hidden hierarchies, sub-cells, unreported links, and disruption impact in criminal investigation data.
